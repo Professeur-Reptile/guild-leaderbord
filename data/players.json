@@ -19,7 +19,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 55,
-      "lifetimeXp": 7034157,
+      "lifetimeXp": 7034241,
       "prestigeRank": 274,
       "title": "pvp_honor_knight_lieutenant"
     },
@@ -59,7 +59,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 5254806,
+      "lifetimeXp": 5260930,
       "prestigeRank": 212,
       "title": "feat_pumpkin_hunter"
     },
@@ -275,6 +275,16 @@
     },
     {
       "rank": 28,
+      "name": "Paladinos",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 44,
+      "lifetimeXp": 2293345,
+      "prestigeRank": 39,
+      "title": "prog_champion"
+    },
+    {
+      "rank": 29,
       "name": "Rtype",
       "cls": "hunter",
       "level": 20,
@@ -282,16 +292,6 @@
       "lifetimeXp": 2240934,
       "prestigeRank": 89,
       "title": "prog_veteran"
-    },
-    {
-      "rank": 29,
-      "name": "Paladinos",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 43,
-      "lifetimeXp": 2211956,
-      "prestigeRank": 39,
-      "title": "prog_champion"
     },
     {
       "rank": 30,
@@ -389,7 +389,7 @@
       "cls": "shaman",
       "level": 20,
       "virtualLevel": 42,
-      "lifetimeXp": 1910412,
+      "lifetimeXp": 1910525,
       "prestigeRank": 26,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -539,7 +539,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 40,
-      "lifetimeXp": 1644661,
+      "lifetimeXp": 1645087,
       "prestigeRank": 56,
       "title": null
     },
@@ -759,7 +759,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 39,
-      "lifetimeXp": 1378922,
+      "lifetimeXp": 1379035,
       "prestigeRank": 0,
       "title": null
     },
@@ -1495,6 +1495,16 @@
     },
     {
       "rank": 150,
+      "name": "nullis",
+      "cls": "druid",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 930175,
+      "prestigeRank": 0,
+      "title": "prog_grandmaster_alchemy"
+    },
+    {
+      "rank": 151,
       "name": "Azechu",
       "cls": "priest",
       "level": 20,
@@ -1504,7 +1514,7 @@
       "title": "prog_grandmaster_enchanting"
     },
     {
-      "rank": 151,
+      "rank": 152,
       "name": "Aeonax",
       "cls": "druid",
       "level": 20,
@@ -1514,7 +1524,7 @@
       "title": "col_reliquary_rank_2"
     },
     {
-      "rank": 152,
+      "rank": 153,
       "name": "onandoff",
       "cls": "warlock",
       "level": 20,
@@ -1524,7 +1534,7 @@
       "title": null
     },
     {
-      "rank": 153,
+      "rank": 154,
       "name": "TUXA",
       "cls": "warrior",
       "level": 20,
@@ -1534,7 +1544,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 154,
+      "rank": 155,
       "name": "Pjiewpjiew",
       "cls": "hunter",
       "level": 20,
@@ -1544,7 +1554,7 @@
       "title": null
     },
     {
-      "rank": 155,
+      "rank": 156,
       "name": "ouson",
       "cls": "hunter",
       "level": 20,
@@ -1554,7 +1564,7 @@
       "title": null
     },
     {
-      "rank": 156,
+      "rank": 157,
       "name": "Rednik",
       "cls": "rogue",
       "level": 20,
@@ -1564,7 +1574,7 @@
       "title": null
     },
     {
-      "rank": 157,
+      "rank": 158,
       "name": "Gosho",
       "cls": "hunter",
       "level": 20,
@@ -1572,16 +1582,6 @@
       "lifetimeXp": 920578,
       "prestigeRank": 0,
       "title": "dgn_nythraxis_deathless"
-    },
-    {
-      "rank": 158,
-      "name": "nullis",
-      "cls": "druid",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 919554,
-      "prestigeRank": 0,
-      "title": "prog_grandmaster_alchemy"
     },
     {
       "rank": 159,
