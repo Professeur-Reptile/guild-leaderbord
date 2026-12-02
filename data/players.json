@@ -19,7 +19,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 56,
-      "lifetimeXp": 7109123,
+      "lifetimeXp": 7205960,
       "prestigeRank": 274,
       "title": "pvp_honor_knight_lieutenant"
     },
@@ -29,8 +29,8 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 55,
-      "lifetimeXp": 6635278,
-      "prestigeRank": 275,
+      "lifetimeXp": 6704135,
+      "prestigeRank": 281,
       "title": "prog_eternal"
     },
     {
@@ -58,8 +58,8 @@
       "name": "Bastian",
       "cls": "warrior",
       "level": 20,
-      "virtualLevel": 52,
-      "lifetimeXp": 5322513,
+      "virtualLevel": 53,
+      "lifetimeXp": 5384013,
       "prestigeRank": 212,
       "title": "feat_pumpkin_hunter"
     },
@@ -79,7 +79,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 51,
-      "lifetimeXp": 4740417,
+      "lifetimeXp": 4743729,
       "prestigeRank": 195,
       "title": "prog_mythic"
     },
@@ -89,7 +89,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 51,
-      "lifetimeXp": 4426739,
+      "lifetimeXp": 4474916,
       "prestigeRank": 0,
       "title": null
     },
@@ -99,7 +99,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 50,
-      "lifetimeXp": 4357202,
+      "lifetimeXp": 4362421,
       "prestigeRank": 0,
       "title": null
     },
@@ -258,9 +258,9 @@
       "name": "Paladinos",
       "cls": "paladin",
       "level": 20,
-      "virtualLevel": 44,
-      "lifetimeXp": 2410870,
-      "prestigeRank": 39,
+      "virtualLevel": 45,
+      "lifetimeXp": 2464661,
+      "prestigeRank": 99,
       "title": "prog_champion"
     },
     {
@@ -305,6 +305,16 @@
     },
     {
       "rank": 31,
+      "name": "MIALEK",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 43,
+      "lifetimeXp": 2169112,
+      "prestigeRank": 20,
+      "title": "col_reliquary_illum_gravewyrm_heroic"
+    },
+    {
+      "rank": 32,
       "name": "thirteen",
       "cls": "shaman",
       "level": 20,
@@ -312,16 +322,6 @@
       "lifetimeXp": 2163078,
       "prestigeRank": 13,
       "title": null
-    },
-    {
-      "rank": 32,
-      "name": "MIALEK",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 43,
-      "lifetimeXp": 2158820,
-      "prestigeRank": 20,
-      "title": "col_reliquary_illum_gravewyrm_heroic"
     },
     {
       "rank": 33,
@@ -359,7 +359,7 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 43,
-      "lifetimeXp": 2023234,
+      "lifetimeXp": 2030942,
       "prestigeRank": 2,
       "title": "feat_pumpkin_hunter"
     },
@@ -389,7 +389,7 @@
       "cls": "shaman",
       "level": 20,
       "virtualLevel": 42,
-      "lifetimeXp": 1919615,
+      "lifetimeXp": 1925769,
       "prestigeRank": 26,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -425,6 +425,16 @@
     },
     {
       "rank": 43,
+      "name": "SirDubalot",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 42,
+      "lifetimeXp": 1840655,
+      "prestigeRank": 63,
+      "title": "prog_mythic"
+    },
+    {
+      "rank": 44,
       "name": "Shindo",
       "cls": "hunter",
       "level": 20,
@@ -432,16 +442,6 @@
       "lifetimeXp": 1836495,
       "prestigeRank": 2,
       "title": "prog_champion"
-    },
-    {
-      "rank": 44,
-      "name": "SirDubalot",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 42,
-      "lifetimeXp": 1834265,
-      "prestigeRank": 63,
-      "title": "prog_mythic"
     },
     {
       "rank": 45,
@@ -529,7 +529,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 40,
-      "lifetimeXp": 1647355,
+      "lifetimeXp": 1647728,
       "prestigeRank": 56,
       "title": null
     },
@@ -1089,7 +1089,7 @@
       "cls": "shaman",
       "level": 20,
       "virtualLevel": 37,
-      "lifetimeXp": 1125032,
+      "lifetimeXp": 1129777,
       "prestigeRank": 0,
       "title": null
     },
@@ -1109,7 +1109,7 @@
       "cls": "priest",
       "level": 20,
       "virtualLevel": 37,
-      "lifetimeXp": 1108771,
+      "lifetimeXp": 1111316,
       "prestigeRank": 0,
       "title": null
     },
@@ -1189,7 +1189,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 36,
-      "lifetimeXp": 1092219,
+      "lifetimeXp": 1093017,
       "prestigeRank": 39,
       "title": "dgn_nythraxis_deathless"
     },
@@ -1299,7 +1299,7 @@
       "cls": "priest",
       "level": 20,
       "virtualLevel": 36,
-      "lifetimeXp": 1021457,
+      "lifetimeXp": 1022001,
       "prestigeRank": 36,
       "title": "prog_champion"
     },
@@ -1399,7 +1399,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 35,
-      "lifetimeXp": 964172,
+      "lifetimeXp": 968249,
       "prestigeRank": 27,
       "title": "prog_champion"
     },
@@ -1455,6 +1455,16 @@
     },
     {
       "rank": 146,
+      "name": "Braxton",
+      "cls": "warrior",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 948181,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 147,
       "name": "parthiban",
       "cls": "warrior",
       "level": 20,
@@ -1464,7 +1474,7 @@
       "title": null
     },
     {
-      "rank": 147,
+      "rank": 148,
       "name": "BESTII",
       "cls": "hunter",
       "level": 20,
@@ -1474,22 +1484,12 @@
       "title": "col_reliquary_rank_4"
     },
     {
-      "rank": 148,
+      "rank": 149,
       "name": "Deadilife",
       "cls": "priest",
       "level": 20,
       "virtualLevel": 35,
       "lifetimeXp": 936251,
-      "prestigeRank": 0,
-      "title": null
-    },
-    {
-      "rank": 149,
-      "name": "Braxton",
-      "cls": "warrior",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 935837,
       "prestigeRank": 0,
       "title": null
     },
@@ -1595,6 +1595,16 @@
     },
     {
       "rank": 160,
+      "name": "Rejla",
+      "cls": "priest",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 915046,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 161,
       "name": "xSPx",
       "cls": "rogue",
       "level": 20,
@@ -1604,7 +1614,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 161,
+      "rank": 162,
       "name": "Yycaruz",
       "cls": "druid",
       "level": 20,
@@ -1612,16 +1622,6 @@
       "lifetimeXp": 913047,
       "prestigeRank": 31,
       "title": "col_reliquary_illum_thunzharr"
-    },
-    {
-      "rank": 162,
-      "name": "Rejla",
-      "cls": "priest",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 909408,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 163,
