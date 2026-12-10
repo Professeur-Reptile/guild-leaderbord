@@ -19,8 +19,8 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 56,
-      "lifetimeXp": 7582004,
-      "prestigeRank": 317,
+      "lifetimeXp": 7635733,
+      "prestigeRank": 321,
       "title": "pvp_honor_knight_lieutenant"
     },
     {
@@ -29,7 +29,7 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 56,
-      "lifetimeXp": 7343335,
+      "lifetimeXp": 7353414,
       "prestigeRank": 308,
       "title": "prog_eternal"
     },
@@ -69,9 +69,9 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 4947541,
-      "prestigeRank": 206,
-      "title": "prog_mythic"
+      "lifetimeXp": 5001267,
+      "prestigeRank": 208,
+      "title": "prog_eternal"
     },
     {
       "rank": 8,
@@ -79,7 +79,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 4864137,
+      "lifetimeXp": 4906598,
       "prestigeRank": 0,
       "title": null
     },
@@ -99,7 +99,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 51,
-      "lifetimeXp": 4630208,
+      "lifetimeXp": 4683905,
       "prestigeRank": 0,
       "title": null
     },
@@ -299,7 +299,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 43,
-      "lifetimeXp": 2204223,
+      "lifetimeXp": 2204368,
       "prestigeRank": 20,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -409,9 +409,9 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 42,
-      "lifetimeXp": 1885832,
-      "prestigeRank": 63,
-      "title": "prog_mythic"
+      "lifetimeXp": 1890609,
+      "prestigeRank": 74,
+      "title": "prog_eternal"
     },
     {
       "rank": 42,
@@ -945,6 +945,16 @@
     },
     {
       "rank": 95,
+      "name": "Gandalfredo",
+      "cls": "druid",
+      "level": 20,
+      "virtualLevel": 38,
+      "lifetimeXp": 1240423,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 96,
       "name": "TiraChinas",
       "cls": "hunter",
       "level": 20,
@@ -954,7 +964,7 @@
       "title": null
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "Velkaran",
       "cls": "rogue",
       "level": 20,
@@ -964,7 +974,7 @@
       "title": "pvp_flag_24h"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "BROTHERTITO",
       "cls": "mage",
       "level": 20,
@@ -972,16 +982,6 @@
       "lifetimeXp": 1233076,
       "prestigeRank": 0,
       "title": "prog_champion"
-    },
-    {
-      "rank": 98,
-      "name": "Gandalfredo",
-      "cls": "druid",
-      "level": 20,
-      "virtualLevel": 38,
-      "lifetimeXp": 1231253,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 99,
@@ -1285,6 +1285,16 @@
     },
     {
       "rank": 129,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 36,
+      "lifetimeXp": 1029512,
+      "prestigeRank": 0,
+      "title": "prog_veteran"
+    },
+    {
+      "rank": 130,
       "name": "tacopriest",
       "cls": "priest",
       "level": 20,
@@ -1294,7 +1304,7 @@
       "title": "dgn_varkhul_flawless"
     },
     {
-      "rank": 130,
+      "rank": 131,
       "name": "ZooLit",
       "cls": "hunter",
       "level": 20,
@@ -1304,7 +1314,7 @@
       "title": null
     },
     {
-      "rank": 131,
+      "rank": 132,
       "name": "abrenia",
       "cls": "warlock",
       "level": 20,
@@ -1314,7 +1324,7 @@
       "title": "prog_masterwright"
     },
     {
-      "rank": 132,
+      "rank": 133,
       "name": "Arrabbiata",
       "cls": "priest",
       "level": 20,
@@ -1324,7 +1334,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 133,
+      "rank": 134,
       "name": "LilyLuna",
       "cls": "warlock",
       "level": 20,
@@ -1332,16 +1342,6 @@
       "lifetimeXp": 1021065,
       "prestigeRank": 34,
       "title": "cmb_thunzharr_unbroken"
-    },
-    {
-      "rank": 134,
-      "name": "madmaxOp",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 36,
-      "lifetimeXp": 1020382,
-      "prestigeRank": 0,
-      "title": "prog_veteran"
     },
     {
       "rank": 135,
@@ -1685,6 +1685,16 @@
     },
     {
       "rank": 169,
+      "name": "PAperclip",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 34,
+      "lifetimeXp": 902875,
+      "prestigeRank": 0,
+      "title": "feat_title_hollow_grinned"
+    },
+    {
+      "rank": 170,
       "name": "ROROTANK",
       "cls": "warrior",
       "level": 20,
@@ -1694,7 +1704,7 @@
       "title": null
     },
     {
-      "rank": 170,
+      "rank": 171,
       "name": "DIAPER ABUSER",
       "cls": "warrior",
       "level": 20,
@@ -1702,16 +1712,6 @@
       "lifetimeXp": 900006,
       "prestigeRank": 20,
       "title": null
-    },
-    {
-      "rank": 171,
-      "name": "PAperclip",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 34,
-      "lifetimeXp": 899221,
-      "prestigeRank": 0,
-      "title": "feat_title_hollow_grinned"
     },
     {
       "rank": 172,
