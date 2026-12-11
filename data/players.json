@@ -19,7 +19,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 56,
-      "lifetimeXp": 7635733,
+      "lifetimeXp": 7635961,
       "prestigeRank": 321,
       "title": "pvp_honor_knight_lieutenant"
     },
@@ -29,8 +29,8 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 56,
-      "lifetimeXp": 7353414,
-      "prestigeRank": 308,
+      "lifetimeXp": 7416546,
+      "prestigeRank": 312,
       "title": "prog_eternal"
     },
     {
@@ -69,7 +69,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 5001267,
+      "lifetimeXp": 5007736,
       "prestigeRank": 208,
       "title": "prog_eternal"
     },
@@ -99,7 +99,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 51,
-      "lifetimeXp": 4683905,
+      "lifetimeXp": 4692282,
       "prestigeRank": 0,
       "title": null
     },
@@ -195,21 +195,21 @@
     },
     {
       "rank": 20,
-      "name": "Doktorek",
-      "cls": "hunter",
+      "name": "Paladinos",
+      "cls": "paladin",
       "level": 20,
       "virtualLevel": 47,
-      "lifetimeXp": 3044104,
+      "lifetimeXp": 3082880,
       "prestigeRank": 118,
       "title": "prog_mythic"
     },
     {
       "rank": 21,
-      "name": "Paladinos",
-      "cls": "paladin",
+      "name": "Doktorek",
+      "cls": "hunter",
       "level": 20,
       "virtualLevel": 47,
-      "lifetimeXp": 3031652,
+      "lifetimeXp": 3044104,
       "prestigeRank": 118,
       "title": "prog_mythic"
     },
@@ -409,7 +409,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 42,
-      "lifetimeXp": 1890609,
+      "lifetimeXp": 1901435,
       "prestigeRank": 74,
       "title": "prog_eternal"
     },
@@ -1245,6 +1245,16 @@
     },
     {
       "rank": 125,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 36,
+      "lifetimeXp": 1072114,
+      "prestigeRank": 0,
+      "title": "prog_veteran"
+    },
+    {
+      "rank": 126,
       "name": "Yascra",
       "cls": "hunter",
       "level": 20,
@@ -1254,7 +1264,7 @@
       "title": null
     },
     {
-      "rank": 126,
+      "rank": 127,
       "name": "Ceyms",
       "cls": "mage",
       "level": 20,
@@ -1264,7 +1274,7 @@
       "title": "prog_masterwright"
     },
     {
-      "rank": 127,
+      "rank": 128,
       "name": "Valkyria",
       "cls": "druid",
       "level": 20,
@@ -1274,7 +1284,7 @@
       "title": null
     },
     {
-      "rank": 128,
+      "rank": 129,
       "name": "Hunters",
       "cls": "hunter",
       "level": 20,
@@ -1282,16 +1292,6 @@
       "lifetimeXp": 1040868,
       "prestigeRank": 35,
       "title": "prog_paragon"
-    },
-    {
-      "rank": 129,
-      "name": "madmaxOp",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 36,
-      "lifetimeXp": 1029512,
-      "prestigeRank": 0,
-      "title": "prog_veteran"
     },
     {
       "rank": 130,
@@ -1329,7 +1329,7 @@
       "cls": "priest",
       "level": 20,
       "virtualLevel": 36,
-      "lifetimeXp": 1022360,
+      "lifetimeXp": 1023352,
       "prestigeRank": 36,
       "title": "prog_champion"
     },
@@ -1405,6 +1405,16 @@
     },
     {
       "rank": 141,
+      "name": "Braxton",
+      "cls": "warrior",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 990964,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 142,
       "name": "strelomet",
       "cls": "hunter",
       "level": 20,
@@ -1414,7 +1424,7 @@
       "title": "dgn_nythraxis_deathless"
     },
     {
-      "rank": 142,
+      "rank": 143,
       "name": "AlexPicaro",
       "cls": "rogue",
       "level": 20,
@@ -1424,7 +1434,7 @@
       "title": null
     },
     {
-      "rank": 143,
+      "rank": 144,
       "name": "TomatoTony",
       "cls": "mage",
       "level": 20,
@@ -1434,7 +1444,7 @@
       "title": "col_reliquary_illum_nythraxis_heroic"
     },
     {
-      "rank": 144,
+      "rank": 145,
       "name": "Voldigoad",
       "cls": "warrior",
       "level": 20,
@@ -1444,23 +1454,13 @@
       "title": "prog_champion"
     },
     {
-      "rank": 145,
+      "rank": 146,
       "name": "Hook",
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 35,
       "lifetimeXp": 963735,
       "prestigeRank": 34,
-      "title": null
-    },
-    {
-      "rank": 146,
-      "name": "Braxton",
-      "cls": "warrior",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 961474,
-      "prestigeRank": 0,
       "title": null
     },
     {
@@ -1945,6 +1945,16 @@
     },
     {
       "rank": 195,
+      "name": "Sagitariuss",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 34,
+      "lifetimeXp": 848311,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 196,
       "name": "Jocph",
       "cls": "warlock",
       "level": 20,
@@ -1954,7 +1964,7 @@
       "title": "prog_grandmaster_alchemy"
     },
     {
-      "rank": 196,
+      "rank": 197,
       "name": "Asland",
       "cls": "hunter",
       "level": 20,
@@ -1964,7 +1974,7 @@
       "title": null
     },
     {
-      "rank": 197,
+      "rank": 198,
       "name": "SlasherCaster",
       "cls": "mage",
       "level": 20,
@@ -1974,7 +1984,7 @@
       "title": "dlv_nhalia_bells"
     },
     {
-      "rank": 198,
+      "rank": 199,
       "name": "Black Turtle",
       "cls": "warrior",
       "level": 20,
@@ -1984,23 +1994,13 @@
       "title": "dgn_nythraxis_deathless"
     },
     {
-      "rank": 199,
+      "rank": 200,
       "name": "ggos",
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 34,
       "lifetimeXp": 844823,
       "prestigeRank": 28,
-      "title": null
-    },
-    {
-      "rank": 200,
-      "name": "skude",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 34,
-      "lifetimeXp": 844289,
-      "prestigeRank": 0,
       "title": null
     }
   ]
