@@ -19,8 +19,8 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 57,
-      "lifetimeXp": 8276479,
-      "prestigeRank": 347,
+      "lifetimeXp": 8320249,
+      "prestigeRank": 351,
       "title": "pvp_honor_knight_lieutenant"
     },
     {
@@ -29,8 +29,8 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 57,
-      "lifetimeXp": 7826708,
-      "prestigeRank": 330,
+      "lifetimeXp": 7909274,
+      "prestigeRank": 333,
       "title": "prog_eternal"
     },
     {
@@ -128,8 +128,8 @@
       "name": "Paladinos",
       "cls": "paladin",
       "level": 20,
-      "virtualLevel": 48,
-      "lifetimeXp": 3592029,
+      "virtualLevel": 49,
+      "lifetimeXp": 3649233,
       "prestigeRank": 135,
       "title": "prog_mythic"
     },
@@ -299,7 +299,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 43,
-      "lifetimeXp": 2207965,
+      "lifetimeXp": 2208065,
       "prestigeRank": 20,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -715,6 +715,16 @@
     },
     {
       "rank": 72,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 39,
+      "lifetimeXp": 1423709,
+      "prestigeRank": 0,
+      "title": "prog_veteran"
+    },
+    {
+      "rank": 73,
       "name": "HanzoKal",
       "cls": "rogue",
       "level": 20,
@@ -724,7 +734,7 @@
       "title": "dgn_drowned_temple_cantor"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "Spectra",
       "cls": "warrior",
       "level": 20,
@@ -734,7 +744,7 @@
       "title": null
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "Lowlife",
       "cls": "warrior",
       "level": 20,
@@ -744,7 +754,7 @@
       "title": "prog_grandmaster_enchanting"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "eras",
       "cls": "rogue",
       "level": 20,
@@ -754,7 +764,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "Obronca",
       "cls": "paladin",
       "level": 20,
@@ -764,7 +774,7 @@
       "title": null
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "Shkuroshyup",
       "cls": "mage",
       "level": 20,
@@ -774,7 +784,7 @@
       "title": null
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "newbietext",
       "cls": "druid",
       "level": 20,
@@ -784,7 +794,7 @@
       "title": "dlv_nhalia_bells"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "Hooga",
       "cls": "hunter",
       "level": 20,
@@ -792,16 +802,6 @@
       "lifetimeXp": 1376978,
       "prestigeRank": 51,
       "title": "col_reliquary_rank_4"
-    },
-    {
-      "rank": 80,
-      "name": "madmaxOp",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 39,
-      "lifetimeXp": 1364088,
-      "prestigeRank": 0,
-      "title": "prog_veteran"
     },
     {
       "rank": 81,
@@ -975,6 +975,16 @@
     },
     {
       "rank": 98,
+      "name": "abrenia",
+      "cls": "warlock",
+      "level": 20,
+      "virtualLevel": 38,
+      "lifetimeXp": 1240608,
+      "prestigeRank": 0,
+      "title": "prog_masterwright"
+    },
+    {
+      "rank": 99,
       "name": "TiraChinas",
       "cls": "hunter",
       "level": 20,
@@ -984,7 +994,7 @@
       "title": null
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "Velkaran",
       "cls": "rogue",
       "level": 20,
@@ -994,7 +1004,7 @@
       "title": "pvp_flag_24h"
     },
     {
-      "rank": 100,
+      "rank": 101,
       "name": "BROTHERTITO",
       "cls": "mage",
       "level": 20,
@@ -1004,7 +1014,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 101,
+      "rank": 102,
       "name": "Lovekiss",
       "cls": "mage",
       "level": 20,
@@ -1014,7 +1024,7 @@
       "title": "col_reliquary_rank_3"
     },
     {
-      "rank": 102,
+      "rank": 103,
       "name": "Zehdan",
       "cls": "paladin",
       "level": 20,
@@ -1024,7 +1034,7 @@
       "title": null
     },
     {
-      "rank": 103,
+      "rank": 104,
       "name": "BigDamage",
       "cls": "warrior",
       "level": 20,
@@ -1034,7 +1044,7 @@
       "title": "col_reliquary_rank_4"
     },
     {
-      "rank": 104,
+      "rank": 105,
       "name": "ZooLet",
       "cls": "hunter",
       "level": 20,
@@ -1042,16 +1052,6 @@
       "lifetimeXp": 1206155,
       "prestigeRank": 0,
       "title": null
-    },
-    {
-      "rank": 105,
-      "name": "abrenia",
-      "cls": "warlock",
-      "level": 20,
-      "virtualLevel": 37,
-      "lifetimeXp": 1201582,
-      "prestigeRank": 0,
-      "title": "prog_masterwright"
     },
     {
       "rank": 106,
@@ -1095,6 +1095,16 @@
     },
     {
       "rank": 110,
+      "name": "Sagitariuss",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 37,
+      "lifetimeXp": 1180723,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 111,
       "name": "Btos",
       "cls": "hunter",
       "level": 20,
@@ -1104,7 +1114,7 @@
       "title": null
     },
     {
-      "rank": 111,
+      "rank": 112,
       "name": "ZooLot",
       "cls": "hunter",
       "level": 20,
@@ -1114,7 +1124,7 @@
       "title": null
     },
     {
-      "rank": 112,
+      "rank": 113,
       "name": "HanzoKin",
       "cls": "warrior",
       "level": 20,
@@ -1122,16 +1132,6 @@
       "lifetimeXp": 1139058,
       "prestigeRank": 23,
       "title": "prog_farming_100"
-    },
-    {
-      "rank": 113,
-      "name": "Sagitariuss",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 37,
-      "lifetimeXp": 1132886,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 114,
@@ -1425,6 +1425,16 @@
     },
     {
       "rank": 143,
+      "name": "skude",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 985909,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 144,
       "name": "strelomet",
       "cls": "hunter",
       "level": 20,
@@ -1434,7 +1444,7 @@
       "title": "dgn_nythraxis_deathless"
     },
     {
-      "rank": 144,
+      "rank": 145,
       "name": "AlexPicaro",
       "cls": "rogue",
       "level": 20,
@@ -1444,7 +1454,7 @@
       "title": null
     },
     {
-      "rank": 145,
+      "rank": 146,
       "name": "TomatoTony",
       "cls": "mage",
       "level": 20,
@@ -1452,16 +1462,6 @@
       "lifetimeXp": 974982,
       "prestigeRank": 30,
       "title": "col_reliquary_illum_nythraxis_heroic"
-    },
-    {
-      "rank": 146,
-      "name": "skude",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 968414,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 147,
@@ -1739,7 +1739,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 34,
-      "lifetimeXp": 896367,
+      "lifetimeXp": 896657,
       "prestigeRank": 0,
       "title": null
     },
