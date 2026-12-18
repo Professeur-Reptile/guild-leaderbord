@@ -29,8 +29,8 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 57,
-      "lifetimeXp": 7999455,
-      "prestigeRank": 337,
+      "lifetimeXp": 8069608,
+      "prestigeRank": 340,
       "title": "prog_eternal"
     },
     {
@@ -79,7 +79,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 5155110,
+      "lifetimeXp": 5203383,
       "prestigeRank": 0,
       "title": null
     },
@@ -129,7 +129,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 49,
-      "lifetimeXp": 3649233,
+      "lifetimeXp": 3652907,
       "prestigeRank": 135,
       "title": "prog_mythic"
     },
@@ -485,22 +485,22 @@
     },
     {
       "rank": 49,
+      "name": "Jorix",
+      "cls": "druid",
+      "level": 20,
+      "virtualLevel": 41,
+      "lifetimeXp": 1684783,
+      "prestigeRank": 56,
+      "title": null
+    },
+    {
+      "rank": 50,
       "name": "HardShama",
       "cls": "shaman",
       "level": 20,
       "virtualLevel": 41,
       "lifetimeXp": 1677256,
       "prestigeRank": 64,
-      "title": null
-    },
-    {
-      "rank": 50,
-      "name": "Jorix",
-      "cls": "druid",
-      "level": 20,
-      "virtualLevel": 41,
-      "lifetimeXp": 1674775,
-      "prestigeRank": 56,
       "title": null
     },
     {
@@ -615,6 +615,16 @@
     },
     {
       "rank": 62,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 40,
+      "lifetimeXp": 1558159,
+      "prestigeRank": 0,
+      "title": "exp_clue_ten_caskets"
+    },
+    {
+      "rank": 63,
       "name": "Khanh an",
       "cls": "mage",
       "level": 20,
@@ -624,7 +634,7 @@
       "title": "dgn_nythraxis_deathless"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "Yaxo",
       "cls": "rogue",
       "level": 20,
@@ -634,7 +644,7 @@
       "title": null
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "SHADOW PIZZA",
       "cls": "priest",
       "level": 20,
@@ -644,7 +654,7 @@
       "title": null
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "Qishi",
       "cls": "paladin",
       "level": 20,
@@ -654,7 +664,7 @@
       "title": null
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "HanzoKan",
       "cls": "paladin",
       "level": 20,
@@ -662,16 +672,6 @@
       "lifetimeXp": 1520057,
       "prestigeRank": 0,
       "title": "feat_title_trickster"
-    },
-    {
-      "rank": 67,
-      "name": "madmaxOp",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 39,
-      "lifetimeXp": 1482916,
-      "prestigeRank": 0,
-      "title": "cmb_thunzharr_unbroken"
     },
     {
       "rank": 68,
@@ -835,6 +835,16 @@
     },
     {
       "rank": 84,
+      "name": "abrenia",
+      "cls": "warlock",
+      "level": 20,
+      "virtualLevel": 38,
+      "lifetimeXp": 1310329,
+      "prestigeRank": 0,
+      "title": "prog_masterwright"
+    },
+    {
+      "rank": 85,
       "name": "Didel",
       "cls": "paladin",
       "level": 20,
@@ -844,7 +854,7 @@
       "title": null
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "faker",
       "cls": "shaman",
       "level": 20,
@@ -854,7 +864,7 @@
       "title": null
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "Eihaba Yujdicc",
       "cls": "warrior",
       "level": 20,
@@ -864,7 +874,7 @@
       "title": null
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "Sir-G",
       "cls": "paladin",
       "level": 20,
@@ -874,7 +884,17 @@
       "title": "exp_world_traveler"
     },
     {
-      "rank": 88,
+      "rank": 89,
+      "name": "Sagitariuss",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 38,
+      "lifetimeXp": 1299270,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 90,
       "name": "Frostlady",
       "cls": "mage",
       "level": 20,
@@ -884,7 +904,7 @@
       "title": "dgn_korzul_flawless"
     },
     {
-      "rank": 89,
+      "rank": 91,
       "name": "laggyleggy",
       "cls": "shaman",
       "level": 20,
@@ -894,7 +914,7 @@
       "title": null
     },
     {
-      "rank": 90,
+      "rank": 92,
       "name": "ZooLut",
       "cls": "hunter",
       "level": 20,
@@ -904,7 +924,7 @@
       "title": null
     },
     {
-      "rank": 91,
+      "rank": 93,
       "name": "ogoro",
       "cls": "shaman",
       "level": 20,
@@ -914,17 +934,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 92,
-      "name": "abrenia",
-      "cls": "warlock",
-      "level": 20,
-      "virtualLevel": 38,
-      "lifetimeXp": 1274511,
-      "prestigeRank": 0,
-      "title": "prog_masterwright"
-    },
-    {
-      "rank": 93,
+      "rank": 94,
       "name": "Kaligola",
       "cls": "rogue",
       "level": 20,
@@ -932,16 +942,6 @@
       "lifetimeXp": 1257571,
       "prestigeRank": 15,
       "title": "prog_veteran"
-    },
-    {
-      "rank": 94,
-      "name": "Sagitariuss",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 38,
-      "lifetimeXp": 1253753,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 95,
@@ -1325,6 +1325,16 @@
     },
     {
       "rank": 133,
+      "name": "skude",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 36,
+      "lifetimeXp": 1030588,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 134,
       "name": "tacopriest",
       "cls": "priest",
       "level": 20,
@@ -1334,7 +1344,7 @@
       "title": "dgn_varkhul_flawless"
     },
     {
-      "rank": 134,
+      "rank": 135,
       "name": "ZooLit",
       "cls": "hunter",
       "level": 20,
@@ -1344,7 +1354,7 @@
       "title": null
     },
     {
-      "rank": 135,
+      "rank": 136,
       "name": "LilyLuna",
       "cls": "warlock",
       "level": 20,
@@ -1354,7 +1364,7 @@
       "title": "cmb_thunzharr_unbroken"
     },
     {
-      "rank": 136,
+      "rank": 137,
       "name": "Braxton",
       "cls": "warrior",
       "level": 20,
@@ -1364,7 +1374,7 @@
       "title": null
     },
     {
-      "rank": 137,
+      "rank": 138,
       "name": "Kalasag",
       "cls": "paladin",
       "level": 20,
@@ -1374,7 +1384,7 @@
       "title": null
     },
     {
-      "rank": 138,
+      "rank": 139,
       "name": "xuNRiiSE",
       "cls": "rogue",
       "level": 20,
@@ -1384,7 +1394,7 @@
       "title": null
     },
     {
-      "rank": 139,
+      "rank": 140,
       "name": "snowdorf",
       "cls": "paladin",
       "level": 20,
@@ -1394,23 +1404,13 @@
       "title": "prog_grandmaster_weaponcrafting"
     },
     {
-      "rank": 140,
+      "rank": 141,
       "name": "Kuli Tempur",
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 36,
       "lifetimeXp": 1007393,
       "prestigeRank": 36,
-      "title": null
-    },
-    {
-      "rank": 141,
-      "name": "skude",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 36,
-      "lifetimeXp": 1004080,
-      "prestigeRank": 0,
       "title": null
     },
     {
