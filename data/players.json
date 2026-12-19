@@ -5,6 +5,16 @@
   "players": [
     {
       "rank": 1,
+      "name": "Wicca",
+      "cls": "druid",
+      "level": 20,
+      "virtualLevel": 57,
+      "lifetimeXp": 8589723,
+      "prestigeRank": 363,
+      "title": "pvp_honor_knight_lieutenant"
+    },
+    {
+      "rank": 2,
       "name": "Faceless",
       "cls": "druid",
       "level": 20,
@@ -14,22 +24,12 @@
       "title": "prog_eternal"
     },
     {
-      "rank": 2,
-      "name": "Wicca",
-      "cls": "druid",
-      "level": 20,
-      "virtualLevel": 57,
-      "lifetimeXp": 8525332,
-      "prestigeRank": 360,
-      "title": "pvp_honor_knight_lieutenant"
-    },
-    {
       "rank": 3,
       "name": "snipercup",
       "cls": "mage",
       "level": 20,
       "virtualLevel": 57,
-      "lifetimeXp": 8077786,
+      "lifetimeXp": 8079700,
       "prestigeRank": 340,
       "title": "prog_eternal"
     },
@@ -79,7 +79,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 5203383,
+      "lifetimeXp": 5255811,
       "prestigeRank": 0,
       "title": null
     },
@@ -89,7 +89,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 4842416,
+      "lifetimeXp": 4864253,
       "prestigeRank": 0,
       "title": null
     },
@@ -129,7 +129,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 49,
-      "lifetimeXp": 3702683,
+      "lifetimeXp": 3771113,
       "prestigeRank": 135,
       "title": "prog_mythic"
     },
@@ -205,6 +205,16 @@
     },
     {
       "rank": 21,
+      "name": "Duallam",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 47,
+      "lifetimeXp": 3124898,
+      "prestigeRank": 117,
+      "title": null
+    },
+    {
+      "rank": 22,
       "name": "Doktorek",
       "cls": "hunter",
       "level": 20,
@@ -212,16 +222,6 @@
       "lifetimeXp": 3044104,
       "prestigeRank": 118,
       "title": "prog_mythic"
-    },
-    {
-      "rank": 22,
-      "name": "Duallam",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 46,
-      "lifetimeXp": 2975553,
-      "prestigeRank": 117,
-      "title": null
     },
     {
       "rank": 23,
@@ -299,7 +299,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 43,
-      "lifetimeXp": 2208065,
+      "lifetimeXp": 2208165,
       "prestigeRank": 20,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -619,7 +619,7 @@
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 40,
-      "lifetimeXp": 1558159,
+      "lifetimeXp": 1561155,
       "prestigeRank": 0,
       "title": "exp_clue_ten_caskets"
     },
@@ -849,7 +849,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 38,
-      "lifetimeXp": 1313047,
+      "lifetimeXp": 1316372,
       "prestigeRank": 0,
       "title": null
     },
