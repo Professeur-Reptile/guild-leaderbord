@@ -9,8 +9,8 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 8685197,
-      "prestigeRank": 367,
+      "lifetimeXp": 8766979,
+      "prestigeRank": 370,
       "title": "pvp_honor_knight_lieutenant"
     },
     {
@@ -49,7 +49,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 53,
-      "lifetimeXp": 5801837,
+      "lifetimeXp": 5860288,
       "prestigeRank": 212,
       "title": "feat_pumpkin_hunter"
     },
@@ -69,7 +69,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 53,
-      "lifetimeXp": 5383743,
+      "lifetimeXp": 5429404,
       "prestigeRank": 208,
       "title": "prog_eternal"
     },
@@ -89,7 +89,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 4880727,
+      "lifetimeXp": 4903506,
       "prestigeRank": 0,
       "title": null
     },
@@ -169,7 +169,7 @@
       "cls": "rogue",
       "level": 20,
       "virtualLevel": 48,
-      "lifetimeXp": 3469869,
+      "lifetimeXp": 3469967,
       "prestigeRank": 42,
       "title": "pvp_flag_1h"
     },
@@ -209,7 +209,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 47,
-      "lifetimeXp": 3126996,
+      "lifetimeXp": 3157777,
       "prestigeRank": 117,
       "title": null
     },
@@ -309,7 +309,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 43,
-      "lifetimeXp": 2208664,
+      "lifetimeXp": 2208764,
       "prestigeRank": 20,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -465,6 +465,16 @@
     },
     {
       "rank": 47,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 41,
+      "lifetimeXp": 1772754,
+      "prestigeRank": 0,
+      "title": "exp_clue_ten_caskets"
+    },
+    {
+      "rank": 48,
       "name": "Pabletah",
       "cls": "warrior",
       "level": 20,
@@ -474,7 +484,7 @@
       "title": null
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Wiccah",
       "cls": "druid",
       "level": 20,
@@ -484,27 +494,27 @@
       "title": "prog_rift_watch_champion"
     },
     {
-      "rank": 49,
-      "name": "madmaxOp",
+      "rank": 50,
+      "name": "CTA",
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 41,
-      "lifetimeXp": 1703285,
-      "prestigeRank": 0,
-      "title": "exp_clue_ten_caskets"
+      "lifetimeXp": 1732457,
+      "prestigeRank": 65,
+      "title": "col_discovery_150"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "Jorix",
       "cls": "druid",
       "level": 20,
       "virtualLevel": 41,
-      "lifetimeXp": 1695267,
+      "lifetimeXp": 1698925,
       "prestigeRank": 56,
       "title": null
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "Roots",
       "cls": "druid",
       "level": 20,
@@ -512,16 +522,6 @@
       "lifetimeXp": 1694334,
       "prestigeRank": 57,
       "title": "prog_eternal"
-    },
-    {
-      "rank": 52,
-      "name": "CTA",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 41,
-      "lifetimeXp": 1680515,
-      "prestigeRank": 65,
-      "title": "col_discovery_150"
     },
     {
       "rank": 53,
@@ -635,6 +635,16 @@
     },
     {
       "rank": 64,
+      "name": "abrenia",
+      "cls": "warlock",
+      "level": 20,
+      "virtualLevel": 40,
+      "lifetimeXp": 1544388,
+      "prestigeRank": 0,
+      "title": "prog_grandmaster_alchemy"
+    },
+    {
+      "rank": 65,
       "name": "Yaxo",
       "cls": "rogue",
       "level": 20,
@@ -644,7 +654,7 @@
       "title": null
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "SHADOW PIZZA",
       "cls": "priest",
       "level": 20,
@@ -654,7 +664,7 @@
       "title": null
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "Qishi",
       "cls": "paladin",
       "level": 20,
@@ -664,7 +674,7 @@
       "title": null
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "HanzoKan",
       "cls": "paladin",
       "level": 20,
@@ -672,16 +682,6 @@
       "lifetimeXp": 1520057,
       "prestigeRank": 0,
       "title": "feat_title_trickster"
-    },
-    {
-      "rank": 68,
-      "name": "abrenia",
-      "cls": "warlock",
-      "level": 20,
-      "virtualLevel": 39,
-      "lifetimeXp": 1490786,
-      "prestigeRank": 0,
-      "title": "prog_grandmaster_alchemy"
     },
     {
       "rank": 69,
@@ -745,6 +745,16 @@
     },
     {
       "rank": 75,
+      "name": "Sagitariuss",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 39,
+      "lifetimeXp": 1413712,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 76,
       "name": "Spectra",
       "cls": "warrior",
       "level": 20,
@@ -754,7 +764,7 @@
       "title": null
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "Lowlife",
       "cls": "warrior",
       "level": 20,
@@ -764,7 +774,7 @@
       "title": "prog_grandmaster_enchanting"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "Obronca",
       "cls": "paladin",
       "level": 20,
@@ -774,7 +784,7 @@
       "title": null
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "eras",
       "cls": "rogue",
       "level": 20,
@@ -784,23 +794,13 @@
       "title": "prog_champion"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "Shkuroshyup",
       "cls": "mage",
       "level": 20,
       "virtualLevel": 39,
       "lifetimeXp": 1383685,
       "prestigeRank": 48,
-      "title": null
-    },
-    {
-      "rank": 80,
-      "name": "Sagitariuss",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 39,
-      "lifetimeXp": 1383527,
-      "prestigeRank": 0,
       "title": null
     },
     {
@@ -1475,6 +1475,16 @@
     },
     {
       "rank": 148,
+      "name": "Rejla",
+      "cls": "priest",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 965102,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 149,
       "name": "Hook",
       "cls": "warrior",
       "level": 20,
@@ -1484,7 +1494,7 @@
       "title": null
     },
     {
-      "rank": 149,
+      "rank": 150,
       "name": "PUNKCU",
       "cls": "mage",
       "level": 20,
@@ -1494,7 +1504,7 @@
       "title": null
     },
     {
-      "rank": 150,
+      "rank": 151,
       "name": "Murat",
       "cls": "hunter",
       "level": 20,
@@ -1504,22 +1514,12 @@
       "title": null
     },
     {
-      "rank": 151,
+      "rank": 152,
       "name": "Chaman-Ken",
       "cls": "shaman",
       "level": 20,
       "virtualLevel": 35,
       "lifetimeXp": 953637,
-      "prestigeRank": 0,
-      "title": null
-    },
-    {
-      "rank": 152,
-      "name": "Rejla",
-      "cls": "priest",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 949884,
       "prestigeRank": 0,
       "title": null
     },
