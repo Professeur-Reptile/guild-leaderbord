@@ -9,7 +9,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 9123399,
+      "lifetimeXp": 9186346,
       "prestigeRank": 385,
       "title": "pvp_honor_knight_lieutenant"
     },
@@ -65,6 +65,16 @@
     },
     {
       "rank": 7,
+      "name": "PALF",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 53,
+      "lifetimeXp": 5464570,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 8,
       "name": "PEEKOMANIAC",
       "cls": "warlock",
       "level": 20,
@@ -74,22 +84,12 @@
       "title": "prog_eternal"
     },
     {
-      "rank": 8,
-      "name": "PALF",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 53,
-      "lifetimeXp": 5414147,
-      "prestigeRank": 0,
-      "title": null
-    },
-    {
       "rank": 9,
       "name": "kahldrek",
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 4974832,
+      "lifetimeXp": 4974954,
       "prestigeRank": 0,
       "title": null
     },
@@ -149,7 +149,7 @@
       "cls": "rogue",
       "level": 20,
       "virtualLevel": 48,
-      "lifetimeXp": 3518160,
+      "lifetimeXp": 3518229,
       "prestigeRank": 42,
       "title": "pvp_flag_1h"
     },
@@ -365,6 +365,16 @@
     },
     {
       "rank": 37,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 43,
+      "lifetimeXp": 2048251,
+      "prestigeRank": 0,
+      "title": "prog_grandmaster_alchemy"
+    },
+    {
+      "rank": 38,
       "name": "Fizban",
       "cls": "mage",
       "level": 20,
@@ -374,7 +384,7 @@
       "title": "feat_pumpkin_hunter"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Potanchy",
       "cls": "paladin",
       "level": 20,
@@ -382,16 +392,6 @@
       "lifetimeXp": 2007488,
       "prestigeRank": 78,
       "title": "feat_title_trickster"
-    },
-    {
-      "rank": 39,
-      "name": "madmaxOp",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 42,
-      "lifetimeXp": 1990242,
-      "prestigeRank": 0,
-      "title": "exp_clue_ten_caskets"
     },
     {
       "rank": 40,
@@ -415,6 +415,16 @@
     },
     {
       "rank": 42,
+      "name": "CTA",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 42,
+      "lifetimeXp": 1925474,
+      "prestigeRank": 71,
+      "title": "col_discovery_150"
+    },
+    {
+      "rank": 43,
       "name": "zarmy",
       "cls": "hunter",
       "level": 20,
@@ -422,16 +432,6 @@
       "lifetimeXp": 1907513,
       "prestigeRank": 0,
       "title": null
-    },
-    {
-      "rank": 43,
-      "name": "CTA",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 42,
-      "lifetimeXp": 1873888,
-      "prestigeRank": 71,
-      "title": "col_discovery_150"
     },
     {
       "rank": 44,
@@ -529,7 +529,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 41,
-      "lifetimeXp": 1677692,
+      "lifetimeXp": 1677915,
       "prestigeRank": 0,
       "title": null
     },
@@ -1135,6 +1135,16 @@
     },
     {
       "rank": 114,
+      "name": "ALfrodo",
+      "cls": "rogue",
+      "level": 20,
+      "virtualLevel": 37,
+      "lifetimeXp": 1146916,
+      "prestigeRank": 1,
+      "title": null
+    },
+    {
+      "rank": 115,
       "name": "HanzoKin",
       "cls": "warrior",
       "level": 20,
@@ -1144,7 +1154,7 @@
       "title": "prog_farming_100"
     },
     {
-      "rank": 115,
+      "rank": 116,
       "name": "Ternasca",
       "cls": "shaman",
       "level": 20,
@@ -1154,7 +1164,7 @@
       "title": null
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Niecia",
       "cls": "priest",
       "level": 20,
@@ -1164,7 +1174,7 @@
       "title": null
     },
     {
-      "rank": 117,
+      "rank": 118,
       "name": "Daanar",
       "cls": "paladin",
       "level": 20,
@@ -1174,7 +1184,7 @@
       "title": null
     },
     {
-      "rank": 118,
+      "rank": 119,
       "name": "Kayaa",
       "cls": "warlock",
       "level": 20,
@@ -1184,7 +1194,7 @@
       "title": "col_reliquary_rank_2"
     },
     {
-      "rank": 119,
+      "rank": 120,
       "name": "HanzoKay",
       "cls": "priest",
       "level": 20,
@@ -1194,7 +1204,7 @@
       "title": "prog_farming_100"
     },
     {
-      "rank": 120,
+      "rank": 121,
       "name": "Uriah",
       "cls": "mage",
       "level": 20,
@@ -1202,16 +1212,6 @@
       "lifetimeXp": 1099524,
       "prestigeRank": 0,
       "title": "pvp_flag_3h"
-    },
-    {
-      "rank": 121,
-      "name": "ALfrodo",
-      "cls": "rogue",
-      "level": 20,
-      "virtualLevel": 36,
-      "lifetimeXp": 1096843,
-      "prestigeRank": 1,
-      "title": null
     },
     {
       "rank": 122,
@@ -1319,7 +1319,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 36,
-      "lifetimeXp": 1048735,
+      "lifetimeXp": 1055527,
       "prestigeRank": 0,
       "title": null
     },
@@ -1799,7 +1799,7 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 34,
-      "lifetimeXp": 890661,
+      "lifetimeXp": 892064,
       "prestigeRank": 0,
       "title": null
     },
