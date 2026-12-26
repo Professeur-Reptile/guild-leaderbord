@@ -9,8 +9,8 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 9267067,
-      "prestigeRank": 389,
+      "lifetimeXp": 9281932,
+      "prestigeRank": 392,
       "title": "pvp_honor_knight_lieutenant"
     },
     {
@@ -59,7 +59,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 53,
-      "lifetimeXp": 5685679,
+      "lifetimeXp": 5727642,
       "prestigeRank": 222,
       "title": "prog_eternal"
     },
@@ -69,7 +69,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 53,
-      "lifetimeXp": 5498485,
+      "lifetimeXp": 5514309,
       "prestigeRank": 0,
       "title": null
     },
@@ -149,7 +149,7 @@
       "cls": "rogue",
       "level": 20,
       "virtualLevel": 48,
-      "lifetimeXp": 3519342,
+      "lifetimeXp": 3520130,
       "prestigeRank": 42,
       "title": "pvp_flag_1h"
     },
@@ -339,9 +339,9 @@
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 43,
-      "lifetimeXp": 2106949,
+      "lifetimeXp": 2129364,
       "prestigeRank": 0,
-      "title": "prog_grandmaster_alchemy"
+      "title": "prog_masterwright"
     },
     {
       "rank": 35,
@@ -465,6 +465,16 @@
     },
     {
       "rank": 47,
+      "name": "Sagitariuss",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 41,
+      "lifetimeXp": 1790491,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 48,
       "name": "Barbaris",
       "cls": "rogue",
       "level": 20,
@@ -474,7 +484,7 @@
       "title": "pvp_flag_24h"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "era",
       "cls": "rogue",
       "level": 20,
@@ -484,7 +494,7 @@
       "title": "soc_market_magnate"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "Pabletah",
       "cls": "warrior",
       "level": 20,
@@ -494,7 +504,7 @@
       "title": null
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "Roots",
       "cls": "druid",
       "level": 20,
@@ -502,16 +512,6 @@
       "lifetimeXp": 1762113,
       "prestigeRank": 57,
       "title": "prog_eternal"
-    },
-    {
-      "rank": 51,
-      "name": "Sagitariuss",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 41,
-      "lifetimeXp": 1746904,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 52,
@@ -635,6 +635,16 @@
     },
     {
       "rank": 64,
+      "name": "Gandalfredo",
+      "cls": "druid",
+      "level": 20,
+      "virtualLevel": 40,
+      "lifetimeXp": 1576262,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 65,
       "name": "SooYa",
       "cls": "hunter",
       "level": 20,
@@ -642,16 +652,6 @@
       "lifetimeXp": 1562194,
       "prestigeRank": 57,
       "title": "prog_veteran"
-    },
-    {
-      "rank": 65,
-      "name": "Gandalfredo",
-      "cls": "druid",
-      "level": 20,
-      "virtualLevel": 40,
-      "lifetimeXp": 1553172,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 66,
@@ -935,6 +935,16 @@
     },
     {
       "rank": 94,
+      "name": "Arrabbiata",
+      "cls": "priest",
+      "level": 20,
+      "virtualLevel": 38,
+      "lifetimeXp": 1267848,
+      "prestigeRank": 44,
+      "title": "prog_champion"
+    },
+    {
+      "rank": 95,
       "name": "Kaligola",
       "cls": "rogue",
       "level": 20,
@@ -944,7 +954,7 @@
       "title": "prog_veteran"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "FULAST",
       "cls": "paladin",
       "level": 20,
@@ -954,7 +964,7 @@
       "title": "chr_vale_chapter_iii"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "NightySalad",
       "cls": "shaman",
       "level": 20,
@@ -964,7 +974,7 @@
       "title": null
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "Bashy",
       "cls": "hunter",
       "level": 20,
@@ -974,7 +984,7 @@
       "title": "prog_paragon"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "CLINT",
       "cls": "hunter",
       "level": 20,
@@ -984,7 +994,7 @@
       "title": null
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "Saggin",
       "cls": "mage",
       "level": 20,
@@ -994,7 +1004,7 @@
       "title": null
     },
     {
-      "rank": 100,
+      "rank": 101,
       "name": "TiraChinas",
       "cls": "hunter",
       "level": 20,
@@ -1004,7 +1014,7 @@
       "title": null
     },
     {
-      "rank": 101,
+      "rank": 102,
       "name": "Velkaran",
       "cls": "rogue",
       "level": 20,
@@ -1014,23 +1024,13 @@
       "title": "pvp_flag_24h"
     },
     {
-      "rank": 102,
+      "rank": 103,
       "name": "BROTHERTITO",
       "cls": "mage",
       "level": 20,
       "virtualLevel": 38,
       "lifetimeXp": 1233076,
       "prestigeRank": 0,
-      "title": "prog_champion"
-    },
-    {
-      "rank": 103,
-      "name": "Arrabbiata",
-      "cls": "priest",
-      "level": 20,
-      "virtualLevel": 38,
-      "lifetimeXp": 1225483,
-      "prestigeRank": 44,
       "title": "prog_champion"
     },
     {
@@ -1085,6 +1085,16 @@
     },
     {
       "rank": 109,
+      "name": "ALfrodo",
+      "cls": "rogue",
+      "level": 20,
+      "virtualLevel": 37,
+      "lifetimeXp": 1195055,
+      "prestigeRank": 1,
+      "title": null
+    },
+    {
+      "rank": 110,
       "name": "annihilator",
       "cls": "hunter",
       "level": 20,
@@ -1094,7 +1104,7 @@
       "title": "dgn_nythraxis_deathless"
     },
     {
-      "rank": 110,
+      "rank": 111,
       "name": "Marinda",
       "cls": "warlock",
       "level": 20,
@@ -1104,7 +1114,7 @@
       "title": "prog_grandmaster_tailoring"
     },
     {
-      "rank": 111,
+      "rank": 112,
       "name": "Summus",
       "cls": "mage",
       "level": 20,
@@ -1114,7 +1124,7 @@
       "title": "prog_paragon"
     },
     {
-      "rank": 112,
+      "rank": 113,
       "name": "Btos",
       "cls": "hunter",
       "level": 20,
@@ -1124,23 +1134,13 @@
       "title": null
     },
     {
-      "rank": 113,
+      "rank": 114,
       "name": "ZooLot",
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 37,
       "lifetimeXp": 1164113,
       "prestigeRank": 0,
-      "title": null
-    },
-    {
-      "rank": 114,
-      "name": "ALfrodo",
-      "cls": "rogue",
-      "level": 20,
-      "virtualLevel": 37,
-      "lifetimeXp": 1146916,
-      "prestigeRank": 1,
       "title": null
     },
     {
@@ -1995,13 +1995,13 @@
     },
     {
       "rank": 200,
-      "name": "porkguy",
-      "cls": "paladin",
+      "name": "Zwida",
+      "cls": "shaman",
       "level": 20,
       "virtualLevel": 34,
-      "lifetimeXp": 849992,
-      "prestigeRank": 0,
-      "title": null
+      "lifetimeXp": 850096,
+      "prestigeRank": 18,
+      "title": "prog_eternal"
     }
   ]
 }
