@@ -9,8 +9,8 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 9357900,
-      "prestigeRank": 395,
+      "lifetimeXp": 9371603,
+      "prestigeRank": 396,
       "title": "pvp_honor_knight_lieutenant"
     },
     {
@@ -89,7 +89,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 4991195,
+      "lifetimeXp": 5018775,
       "prestigeRank": 0,
       "title": null
     },
@@ -319,7 +319,7 @@
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 43,
-      "lifetimeXp": 2195296,
+      "lifetimeXp": 2196870,
       "prestigeRank": 0,
       "title": "col_reliquary_rank_4"
     },
@@ -445,6 +445,16 @@
     },
     {
       "rank": 45,
+      "name": "Sagitariuss",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 42,
+      "lifetimeXp": 1853749,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 46,
       "name": "Whiteghost",
       "cls": "rogue",
       "level": 20,
@@ -452,16 +462,6 @@
       "lifetimeXp": 1843284,
       "prestigeRank": 71,
       "title": "hid_saul_footnote"
-    },
-    {
-      "rank": 46,
-      "name": "Sagitariuss",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 42,
-      "lifetimeXp": 1842098,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 47,
@@ -615,21 +615,21 @@
     },
     {
       "rank": 62,
-      "name": "jhons",
-      "cls": "hunter",
+      "name": "Gandalfredo",
+      "cls": "druid",
       "level": 20,
       "virtualLevel": 40,
-      "lifetimeXp": 1594055,
+      "lifetimeXp": 1609925,
       "prestigeRank": 0,
       "title": null
     },
     {
       "rank": 63,
-      "name": "Gandalfredo",
-      "cls": "druid",
+      "name": "jhons",
+      "cls": "hunter",
       "level": 20,
       "virtualLevel": 40,
-      "lifetimeXp": 1588180,
+      "lifetimeXp": 1594055,
       "prestigeRank": 0,
       "title": null
     },
