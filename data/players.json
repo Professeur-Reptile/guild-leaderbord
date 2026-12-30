@@ -9,7 +9,7 @@
       "cls": "druid",
       "level": 20,
       "virtualLevel": 59,
-      "lifetimeXp": 9602491,
+      "lifetimeXp": 9664775,
       "prestigeRank": 406,
       "title": "dgn_master_of_the_rift"
     },
@@ -19,8 +19,8 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 8893460,
-      "prestigeRank": 376,
+      "lifetimeXp": 8958448,
+      "prestigeRank": 378,
       "title": "prog_eternal"
     },
     {
@@ -49,7 +49,7 @@
       "cls": "warrior",
       "level": 20,
       "virtualLevel": 54,
-      "lifetimeXp": 6105026,
+      "lifetimeXp": 6159069,
       "prestigeRank": 212,
       "title": "feat_pumpkin_hunter"
     },
@@ -58,8 +58,8 @@
       "name": "SirChargeALot",
       "cls": "warrior",
       "level": 20,
-      "virtualLevel": 53,
-      "lifetimeXp": 5819665,
+      "virtualLevel": 54,
+      "lifetimeXp": 5863662,
       "prestigeRank": 222,
       "title": "prog_eternal"
     },
@@ -69,7 +69,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 53,
-      "lifetimeXp": 5661691,
+      "lifetimeXp": 5706761,
       "prestigeRank": 0,
       "title": null
     },
@@ -139,7 +139,7 @@
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 48,
-      "lifetimeXp": 3549234,
+      "lifetimeXp": 3566021,
       "prestigeRank": 0,
       "title": "prog_mythic"
     },
@@ -159,7 +159,7 @@
       "cls": "rogue",
       "level": 20,
       "virtualLevel": 48,
-      "lifetimeXp": 3524256,
+      "lifetimeXp": 3535741,
       "prestigeRank": 42,
       "title": "pvp_flag_1h"
     },
@@ -188,8 +188,8 @@
       "name": "Duallam",
       "cls": "paladin",
       "level": 20,
-      "virtualLevel": 47,
-      "lifetimeXp": 3261610,
+      "virtualLevel": 48,
+      "lifetimeXp": 3289082,
       "prestigeRank": 117,
       "title": null
     },
@@ -269,7 +269,7 @@
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 44,
-      "lifetimeXp": 2389248,
+      "lifetimeXp": 2389920,
       "prestigeRank": 0,
       "title": "col_reliquary_rank_4"
     },
@@ -309,7 +309,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 44,
-      "lifetimeXp": 2275555,
+      "lifetimeXp": 2275655,
       "prestigeRank": 20,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -1085,6 +1085,16 @@
     },
     {
       "rank": 109,
+      "name": "Narcoss",
+      "cls": "mage",
+      "level": 20,
+      "virtualLevel": 37,
+      "lifetimeXp": 1216055,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 110,
       "name": "ZooLet",
       "cls": "hunter",
       "level": 20,
@@ -1094,7 +1104,7 @@
       "title": null
     },
     {
-      "rank": 110,
+      "rank": 111,
       "name": "annihilator",
       "cls": "hunter",
       "level": 20,
@@ -1104,7 +1114,7 @@
       "title": "dgn_nythraxis_deathless"
     },
     {
-      "rank": 111,
+      "rank": 112,
       "name": "Marinda",
       "cls": "warlock",
       "level": 20,
@@ -1114,7 +1124,7 @@
       "title": "prog_grandmaster_tailoring"
     },
     {
-      "rank": 112,
+      "rank": 113,
       "name": "Summus",
       "cls": "mage",
       "level": 20,
@@ -1124,7 +1134,7 @@
       "title": "prog_paragon"
     },
     {
-      "rank": 113,
+      "rank": 114,
       "name": "Btos",
       "cls": "hunter",
       "level": 20,
@@ -1134,7 +1144,7 @@
       "title": null
     },
     {
-      "rank": 114,
+      "rank": 115,
       "name": "ZooLot",
       "cls": "hunter",
       "level": 20,
@@ -1144,7 +1154,7 @@
       "title": null
     },
     {
-      "rank": 115,
+      "rank": 116,
       "name": "HanzoKin",
       "cls": "warrior",
       "level": 20,
@@ -1154,7 +1164,7 @@
       "title": "prog_farming_100"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Ternasca",
       "cls": "shaman",
       "level": 20,
@@ -1164,7 +1174,7 @@
       "title": null
     },
     {
-      "rank": 117,
+      "rank": 118,
       "name": "Niecia",
       "cls": "priest",
       "level": 20,
@@ -1174,23 +1184,13 @@
       "title": null
     },
     {
-      "rank": 118,
+      "rank": 119,
       "name": "Daanar",
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 37,
       "lifetimeXp": 1113376,
       "prestigeRank": 15,
-      "title": null
-    },
-    {
-      "rank": 119,
-      "name": "Narcoss",
-      "cls": "mage",
-      "level": 20,
-      "virtualLevel": 37,
-      "lifetimeXp": 1112451,
-      "prestigeRank": 0,
       "title": null
     },
     {
@@ -1695,6 +1695,16 @@
     },
     {
       "rank": 170,
+      "name": "Gandalfre",
+      "cls": "mage",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 920594,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 171,
       "name": "Gosho",
       "cls": "hunter",
       "level": 20,
@@ -1704,7 +1714,7 @@
       "title": "dgn_nythraxis_deathless"
     },
     {
-      "rank": 171,
+      "rank": 172,
       "name": "xSPx",
       "cls": "rogue",
       "level": 20,
@@ -1714,7 +1724,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 172,
+      "rank": 173,
       "name": "Yycaruz",
       "cls": "druid",
       "level": 20,
@@ -1724,7 +1734,7 @@
       "title": "col_reliquary_illum_thunzharr"
     },
     {
-      "rank": 173,
+      "rank": 174,
       "name": "lolakassss",
       "cls": "warrior",
       "level": 20,
@@ -1734,7 +1744,7 @@
       "title": null
     },
     {
-      "rank": 174,
+      "rank": 175,
       "name": "dutha",
       "cls": "warlock",
       "level": 20,
@@ -1744,7 +1754,7 @@
       "title": null
     },
     {
-      "rank": 175,
+      "rank": 176,
       "name": "ffgox",
       "cls": "warlock",
       "level": 20,
@@ -1754,7 +1764,7 @@
       "title": null
     },
     {
-      "rank": 176,
+      "rank": 177,
       "name": "PAperclip",
       "cls": "hunter",
       "level": 20,
@@ -1764,7 +1774,7 @@
       "title": "feat_title_hollow_grinned"
     },
     {
-      "rank": 177,
+      "rank": 178,
       "name": "ROROTANK",
       "cls": "warrior",
       "level": 20,
@@ -1774,7 +1784,7 @@
       "title": null
     },
     {
-      "rank": 178,
+      "rank": 179,
       "name": "Warken",
       "cls": "druid",
       "level": 20,
@@ -1784,7 +1794,7 @@
       "title": null
     },
     {
-      "rank": 179,
+      "rank": 180,
       "name": "DIAPER ABUSER",
       "cls": "warrior",
       "level": 20,
@@ -1794,7 +1804,7 @@
       "title": null
     },
     {
-      "rank": 180,
+      "rank": 181,
       "name": "KISSMYSWORD",
       "cls": "warrior",
       "level": 20,
@@ -1804,7 +1814,7 @@
       "title": "dgn_korzul_flawless"
     },
     {
-      "rank": 181,
+      "rank": 182,
       "name": "Ninex",
       "cls": "warrior",
       "level": 20,
@@ -1814,7 +1824,7 @@
       "title": "col_reliquary_illum_nythraxis_heroic"
     },
     {
-      "rank": 182,
+      "rank": 183,
       "name": "Priestdim",
       "cls": "priest",
       "level": 20,
@@ -1824,7 +1834,7 @@
       "title": null
     },
     {
-      "rank": 183,
+      "rank": 184,
       "name": "Damhobbitses",
       "cls": "warrior",
       "level": 20,
@@ -1834,23 +1844,13 @@
       "title": "col_reliquary_rank_4"
     },
     {
-      "rank": 184,
+      "rank": 185,
       "name": "czH",
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 34,
       "lifetimeXp": 883438,
       "prestigeRank": 3,
-      "title": null
-    },
-    {
-      "rank": 185,
-      "name": "Gandalfre",
-      "cls": "mage",
-      "level": 20,
-      "virtualLevel": 34,
-      "lifetimeXp": 881685,
-      "prestigeRank": 0,
       "title": null
     },
     {
