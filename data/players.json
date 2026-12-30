@@ -10,7 +10,7 @@
       "level": 20,
       "virtualLevel": 59,
       "lifetimeXp": 9664775,
-      "prestigeRank": 406,
+      "prestigeRank": 409,
       "title": "dgn_master_of_the_rift"
     },
     {
@@ -139,7 +139,7 @@
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 48,
-      "lifetimeXp": 3566021,
+      "lifetimeXp": 3580137,
       "prestigeRank": 0,
       "title": "prog_mythic"
     },
@@ -159,7 +159,7 @@
       "cls": "rogue",
       "level": 20,
       "virtualLevel": 48,
-      "lifetimeXp": 3535741,
+      "lifetimeXp": 3539254,
       "prestigeRank": 42,
       "title": "pvp_flag_1h"
     },
@@ -269,7 +269,7 @@
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 44,
-      "lifetimeXp": 2389920,
+      "lifetimeXp": 2423077,
       "prestigeRank": 0,
       "title": "col_reliquary_rank_4"
     },
@@ -309,7 +309,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 44,
-      "lifetimeXp": 2275655,
+      "lifetimeXp": 2282409,
       "prestigeRank": 20,
       "title": "col_reliquary_illum_gravewyrm_heroic"
     },
@@ -565,6 +565,16 @@
     },
     {
       "rank": 57,
+      "name": "Gandalfredo",
+      "cls": "druid",
+      "level": 20,
+      "virtualLevel": 41,
+      "lifetimeXp": 1657612,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 58,
       "name": "abrenia",
       "cls": "warlock",
       "level": 20,
@@ -574,7 +584,7 @@
       "title": "prog_grandmaster_alchemy"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "Aldey",
       "cls": "hunter",
       "level": 20,
@@ -584,7 +594,7 @@
       "title": "pvp_vcup_wins_25"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "Siyana",
       "cls": "priest",
       "level": 20,
@@ -594,7 +604,7 @@
       "title": "dgn_varkhul_flawless"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "Streeczech",
       "cls": "warlock",
       "level": 20,
@@ -602,16 +612,6 @@
       "lifetimeXp": 1631112,
       "prestigeRank": 0,
       "title": "exp_world_traveler"
-    },
-    {
-      "rank": 61,
-      "name": "Gandalfredo",
-      "cls": "druid",
-      "level": 20,
-      "virtualLevel": 40,
-      "lifetimeXp": 1612709,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 62,
@@ -1045,6 +1045,16 @@
     },
     {
       "rank": 105,
+      "name": "Narcoss",
+      "cls": "mage",
+      "level": 20,
+      "virtualLevel": 38,
+      "lifetimeXp": 1226459,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 106,
       "name": "skude",
       "cls": "hunter",
       "level": 20,
@@ -1054,7 +1064,7 @@
       "title": "prog_masterwright"
     },
     {
-      "rank": 106,
+      "rank": 107,
       "name": "Lovekiss",
       "cls": "mage",
       "level": 20,
@@ -1064,7 +1074,7 @@
       "title": "col_reliquary_rank_3"
     },
     {
-      "rank": 107,
+      "rank": 108,
       "name": "Zehdan",
       "cls": "paladin",
       "level": 20,
@@ -1074,7 +1084,7 @@
       "title": null
     },
     {
-      "rank": 108,
+      "rank": 109,
       "name": "BigDamage",
       "cls": "warrior",
       "level": 20,
@@ -1082,16 +1092,6 @@
       "lifetimeXp": 1219511,
       "prestigeRank": 45,
       "title": "col_reliquary_rank_4"
-    },
-    {
-      "rank": 109,
-      "name": "Narcoss",
-      "cls": "mage",
-      "level": 20,
-      "virtualLevel": 37,
-      "lifetimeXp": 1216055,
-      "prestigeRank": 0,
-      "title": null
     },
     {
       "rank": 110,
@@ -1495,6 +1495,16 @@
     },
     {
       "rank": 150,
+      "name": "Zwida",
+      "cls": "shaman",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 975168,
+      "prestigeRank": 34,
+      "title": "prog_eternal"
+    },
+    {
+      "rank": 151,
       "name": "TomatoTony",
       "cls": "mage",
       "level": 20,
@@ -1504,7 +1514,7 @@
       "title": "col_reliquary_illum_nythraxis_heroic"
     },
     {
-      "rank": 151,
+      "rank": 152,
       "name": "abrenons",
       "cls": "paladin",
       "level": 20,
@@ -1512,16 +1522,6 @@
       "lifetimeXp": 969064,
       "prestigeRank": 0,
       "title": "prog_grandmaster_armorcrafting"
-    },
-    {
-      "rank": 152,
-      "name": "Zwida",
-      "cls": "shaman",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 967785,
-      "prestigeRank": 18,
-      "title": "prog_eternal"
     },
     {
       "rank": 153,
