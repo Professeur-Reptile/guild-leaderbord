@@ -19,8 +19,8 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 8841864,
-      "prestigeRank": 373,
+      "lifetimeXp": 8893460,
+      "prestigeRank": 376,
       "title": "prog_eternal"
     },
     {
@@ -89,7 +89,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 5045063,
+      "lifetimeXp": 5048125,
       "prestigeRank": 0,
       "title": null
     },
@@ -135,6 +135,16 @@
     },
     {
       "rank": 14,
+      "name": "Archijuste",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 48,
+      "lifetimeXp": 3549234,
+      "prestigeRank": 0,
+      "title": "prog_mythic"
+    },
+    {
+      "rank": 15,
       "name": "HanzoKai",
       "cls": "mage",
       "level": 20,
@@ -142,16 +152,6 @@
       "lifetimeXp": 3547023,
       "prestigeRank": 69,
       "title": "prog_church_order_champion"
-    },
-    {
-      "rank": 15,
-      "name": "Archijuste",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 48,
-      "lifetimeXp": 3538982,
-      "prestigeRank": 0,
-      "title": "prog_mythic"
     },
     {
       "rank": 16,
@@ -185,6 +185,16 @@
     },
     {
       "rank": 19,
+      "name": "Duallam",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 47,
+      "lifetimeXp": 3261610,
+      "prestigeRank": 117,
+      "title": null
+    },
+    {
+      "rank": 20,
       "name": "Reaper",
       "cls": "warrior",
       "level": 20,
@@ -194,7 +204,7 @@
       "title": "prog_mythic"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Hunta",
       "cls": "hunter",
       "level": 20,
@@ -202,16 +212,6 @@
       "lifetimeXp": 3223905,
       "prestigeRank": 131,
       "title": "prog_mythic"
-    },
-    {
-      "rank": 21,
-      "name": "Duallam",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 47,
-      "lifetimeXp": 3204901,
-      "prestigeRank": 117,
-      "title": null
     },
     {
       "rank": 22,
@@ -265,6 +265,16 @@
     },
     {
       "rank": 27,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 44,
+      "lifetimeXp": 2389248,
+      "prestigeRank": 0,
+      "title": "col_reliquary_rank_4"
+    },
+    {
+      "rank": 28,
       "name": "Rename",
       "cls": "warrior",
       "level": 20,
@@ -272,16 +282,6 @@
       "lifetimeXp": 2386147,
       "prestigeRank": 67,
       "title": null
-    },
-    {
-      "rank": 28,
-      "name": "madmaxOp",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 44,
-      "lifetimeXp": 2380948,
-      "prestigeRank": 0,
-      "title": "col_reliquary_rank_4"
     },
     {
       "rank": 29,
@@ -1188,8 +1188,8 @@
       "name": "Narcoss",
       "cls": "mage",
       "level": 20,
-      "virtualLevel": 36,
-      "lifetimeXp": 1107749,
+      "virtualLevel": 37,
+      "lifetimeXp": 1112451,
       "prestigeRank": 0,
       "title": null
     },
