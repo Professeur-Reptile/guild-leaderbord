@@ -10,7 +10,7 @@
       "level": 20,
       "virtualLevel": 59,
       "lifetimeXp": 9795756,
-      "prestigeRank": 414,
+      "prestigeRank": 415,
       "title": "dgn_master_of_the_rift"
     },
     {
@@ -19,8 +19,8 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 9043846,
-      "prestigeRank": 381,
+      "lifetimeXp": 9112858,
+      "prestigeRank": 385,
       "title": "prog_eternal"
     },
     {
@@ -89,7 +89,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 5135833,
+      "lifetimeXp": 5181391,
       "prestigeRank": 0,
       "title": null
     },
@@ -515,6 +515,16 @@
     },
     {
       "rank": 52,
+      "name": "Gandalfredo",
+      "cls": "druid",
+      "level": 20,
+      "virtualLevel": 41,
+      "lifetimeXp": 1749380,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 53,
       "name": "Wiccah",
       "cls": "druid",
       "level": 20,
@@ -524,23 +534,13 @@
       "title": "prog_rift_watch_champion"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "Jorix",
       "cls": "druid",
       "level": 20,
       "virtualLevel": 41,
       "lifetimeXp": 1721350,
       "prestigeRank": 56,
-      "title": null
-    },
-    {
-      "rank": 54,
-      "name": "Gandalfredo",
-      "cls": "druid",
-      "level": 20,
-      "virtualLevel": 41,
-      "lifetimeXp": 1721242,
-      "prestigeRank": 0,
       "title": null
     },
     {
@@ -705,6 +705,16 @@
     },
     {
       "rank": 71,
+      "name": "Narcoss",
+      "cls": "mage",
+      "level": 20,
+      "virtualLevel": 39,
+      "lifetimeXp": 1473480,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 72,
       "name": "Kokolina",
       "cls": "priest",
       "level": 20,
@@ -714,23 +724,13 @@
       "title": "dgn_varkhul_flawless"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "eree",
       "cls": "rogue",
       "level": 20,
       "virtualLevel": 39,
       "lifetimeXp": 1458949,
       "prestigeRank": 20,
-      "title": null
-    },
-    {
-      "rank": 73,
-      "name": "Narcoss",
-      "cls": "mage",
-      "level": 20,
-      "virtualLevel": 39,
-      "lifetimeXp": 1458292,
-      "prestigeRank": 0,
       "title": null
     },
     {
@@ -875,6 +875,16 @@
     },
     {
       "rank": 88,
+      "name": "ALfrodo",
+      "cls": "rogue",
+      "level": 20,
+      "virtualLevel": 38,
+      "lifetimeXp": 1306948,
+      "prestigeRank": 1,
+      "title": null
+    },
+    {
+      "rank": 89,
       "name": "faker",
       "cls": "shaman",
       "level": 20,
@@ -884,7 +894,7 @@
       "title": null
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "Eihaba Yujdicc",
       "cls": "warrior",
       "level": 20,
@@ -894,7 +904,7 @@
       "title": null
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "Sir-G",
       "cls": "paladin",
       "level": 20,
@@ -904,7 +914,7 @@
       "title": "exp_world_traveler"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "Frostlady",
       "cls": "mage",
       "level": 20,
@@ -914,7 +924,7 @@
       "title": "dgn_korzul_flawless"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "laggyleggy",
       "cls": "shaman",
       "level": 20,
@@ -924,23 +934,13 @@
       "title": null
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "ZooLut",
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 38,
       "lifetimeXp": 1281310,
       "prestigeRank": 0,
-      "title": null
-    },
-    {
-      "rank": 94,
-      "name": "ALfrodo",
-      "cls": "rogue",
-      "level": 20,
-      "virtualLevel": 38,
-      "lifetimeXp": 1280411,
-      "prestigeRank": 1,
       "title": null
     },
     {
@@ -1715,6 +1715,16 @@
     },
     {
       "rank": 172,
+      "name": "Ahvalin",
+      "cls": "priest",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 919498,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 173,
       "name": "xSPx",
       "cls": "rogue",
       "level": 20,
@@ -1724,7 +1734,7 @@
       "title": "prog_champion"
     },
     {
-      "rank": 173,
+      "rank": 174,
       "name": "Yycaruz",
       "cls": "druid",
       "level": 20,
@@ -1734,7 +1744,7 @@
       "title": "col_reliquary_illum_thunzharr"
     },
     {
-      "rank": 174,
+      "rank": 175,
       "name": "lolakassss",
       "cls": "warrior",
       "level": 20,
@@ -1744,23 +1754,13 @@
       "title": null
     },
     {
-      "rank": 175,
+      "rank": 176,
       "name": "ffgox",
       "cls": "warlock",
       "level": 20,
       "virtualLevel": 35,
       "lifetimeXp": 906811,
       "prestigeRank": 29,
-      "title": null
-    },
-    {
-      "rank": 176,
-      "name": "Ahvalin",
-      "cls": "priest",
-      "level": 20,
-      "virtualLevel": 35,
-      "lifetimeXp": 906701,
-      "prestigeRank": 0,
       "title": null
     },
     {
