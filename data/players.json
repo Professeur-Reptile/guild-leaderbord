@@ -19,7 +19,7 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 58,
-      "lifetimeXp": 9040550,
+      "lifetimeXp": 9040847,
       "prestigeRank": 381,
       "title": "prog_eternal"
     },
@@ -89,7 +89,7 @@
       "cls": "paladin",
       "level": 20,
       "virtualLevel": 52,
-      "lifetimeXp": 5125392,
+      "lifetimeXp": 5128442,
       "prestigeRank": 0,
       "title": null
     },
@@ -255,6 +255,16 @@
     },
     {
       "rank": 26,
+      "name": "madmaxOp",
+      "cls": "hunter",
+      "level": 20,
+      "virtualLevel": 45,
+      "lifetimeXp": 2521546,
+      "prestigeRank": 0,
+      "title": "col_reliquary_rank_4"
+    },
+    {
+      "rank": 27,
       "name": "Diabloww",
       "cls": "mage",
       "level": 20,
@@ -262,16 +272,6 @@
       "lifetimeXp": 2510358,
       "prestigeRank": 94,
       "title": "prog_farming_100"
-    },
-    {
-      "rank": 27,
-      "name": "madmaxOp",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 45,
-      "lifetimeXp": 2497422,
-      "prestigeRank": 0,
-      "title": "col_reliquary_rank_4"
     },
     {
       "rank": 28,
@@ -405,6 +405,16 @@
     },
     {
       "rank": 41,
+      "name": "Sagitariuss",
+      "cls": "paladin",
+      "level": 20,
+      "virtualLevel": 42,
+      "lifetimeXp": 1979443,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 42,
       "name": "Stormypelepin",
       "cls": "shaman",
       "level": 20,
@@ -414,22 +424,12 @@
       "title": "feat_pumpkin_hunter"
     },
     {
-      "rank": 42,
-      "name": "Sagitariuss",
-      "cls": "paladin",
-      "level": 20,
-      "virtualLevel": 42,
-      "lifetimeXp": 1976201,
-      "prestigeRank": 0,
-      "title": null
-    },
-    {
       "rank": 43,
       "name": "CTA",
       "cls": "hunter",
       "level": 20,
       "virtualLevel": 42,
-      "lifetimeXp": 1925474,
+      "lifetimeXp": 1941938,
       "prestigeRank": 71,
       "title": "col_discovery_150"
     },
@@ -859,7 +859,7 @@
       "cls": "mage",
       "level": 20,
       "virtualLevel": 38,
-      "lifetimeXp": 1313347,
+      "lifetimeXp": 1337027,
       "prestigeRank": 0,
       "title": null
     },
@@ -1745,22 +1745,22 @@
     },
     {
       "rank": 175,
+      "name": "ffgox",
+      "cls": "warlock",
+      "level": 20,
+      "virtualLevel": 35,
+      "lifetimeXp": 906811,
+      "prestigeRank": 29,
+      "title": null
+    },
+    {
+      "rank": 176,
       "name": "dutha",
       "cls": "warlock",
       "level": 20,
       "virtualLevel": 35,
       "lifetimeXp": 904504,
       "prestigeRank": 0,
-      "title": null
-    },
-    {
-      "rank": 176,
-      "name": "ffgox",
-      "cls": "warlock",
-      "level": 20,
-      "virtualLevel": 34,
-      "lifetimeXp": 903581,
-      "prestigeRank": 29,
       "title": null
     },
     {
@@ -1915,6 +1915,16 @@
     },
     {
       "rank": 192,
+      "name": "Ahvalin",
+      "cls": "priest",
+      "level": 20,
+      "virtualLevel": 34,
+      "lifetimeXp": 863931,
+      "prestigeRank": 0,
+      "title": null
+    },
+    {
+      "rank": 193,
       "name": "Pop Cap",
       "cls": "hunter",
       "level": 20,
@@ -1924,7 +1934,7 @@
       "title": "prog_grandmaster_weaponcrafting"
     },
     {
-      "rank": 193,
+      "rank": 194,
       "name": "Gameoverr",
       "cls": "warrior",
       "level": 20,
@@ -1934,7 +1944,7 @@
       "title": null
     },
     {
-      "rank": 194,
+      "rank": 195,
       "name": "AlexPaladin",
       "cls": "paladin",
       "level": 20,
@@ -1944,7 +1954,7 @@
       "title": null
     },
     {
-      "rank": 195,
+      "rank": 196,
       "name": "ragnarokk",
       "cls": "warrior",
       "level": 20,
@@ -1954,7 +1964,7 @@
       "title": null
     },
     {
-      "rank": 196,
+      "rank": 197,
       "name": "Lovecoil",
       "cls": "warrior",
       "level": 20,
@@ -1964,7 +1974,7 @@
       "title": null
     },
     {
-      "rank": 197,
+      "rank": 198,
       "name": "HanzoKun",
       "cls": "warlock",
       "level": 20,
@@ -1974,7 +1984,7 @@
       "title": "col_reliquary_rank_2"
     },
     {
-      "rank": 198,
+      "rank": 199,
       "name": "Franny Blessed",
       "cls": "priest",
       "level": 20,
@@ -1984,7 +1994,7 @@
       "title": "col_discovery_150"
     },
     {
-      "rank": 199,
+      "rank": 200,
       "name": "Klerc",
       "cls": "paladin",
       "level": 20,
@@ -1992,16 +2002,6 @@
       "lifetimeXp": 854251,
       "prestigeRank": 29,
       "title": null
-    },
-    {
-      "rank": 200,
-      "name": "Lest",
-      "cls": "hunter",
-      "level": 20,
-      "virtualLevel": 34,
-      "lifetimeXp": 853878,
-      "prestigeRank": 29,
-      "title": "col_reliquary_rank_4"
     }
   ]
 }
